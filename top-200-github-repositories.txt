@@ -1,0 +1,401 @@
+Топ-200 репозиториев GitHub по количеству звёзд
+1. codecrafters-io/build-your-own-x — 569068 stars
+https://github.com/codecrafters-io/build-your-own-x
+2. sindresorhus/awesome — 552184 stars
+https://github.com/sindresorhus/awesome
+3. public-apis/public-apis — 504662 stars
+https://github.com/public-apis/public-apis
+4. morluto/rea — 498345 stars
+https://github.com/morluto/rea
+5. freeCodeCamp/freeCodeCamp — 460220 stars
+https://github.com/freeCodeCamp/freeCodeCamp
+6. EbookFoundation/free-programming-books — 403728 stars
+https://github.com/EbookFoundation/free-programming-books
+7. openclaw/openclaw — 396115 stars
+https://github.com/openclaw/openclaw
+8. donnemartin/system-design-primer — 380310 stars
+https://github.com/donnemartin/system-design-primer
+9. nilbuild/developer-roadmap — 373792 stars
+https://github.com/nilbuild/developer-roadmap
+10. jwasham/coding-interview-university — 365721 stars
+https://github.com/jwasham/coding-interview-university
+11. mattpocock/skills — 346280 stars
+https://github.com/mattpocock/skills
+12. awesome-selfhosted/awesome-selfhosted — 345932 stars
+https://github.com/awesome-selfhosted/awesome-selfhosted
+13. vinta/awesome-python — 339921 stars
+https://github.com/vinta/awesome-python
+14. obra/superpowers — 337285 stars
+https://github.com/obra/superpowers
+15. affaan-m/ECC — 322396 stars
+https://github.com/affaan-m/ECC
+16. deepseek-ai/deepseek-harness — 294457 stars
+https://github.com/deepseek-ai/deepseek-harness
+17. practical-tutorials/project-based-learning — 291478 stars
+https://github.com/practical-tutorials/project-based-learning
+18. 996icu/996.ICU — 277231 stars
+https://github.com/996icu/996.ICU
+19. NousResearch/hermes-agent — 271609 stars
+https://github.com/NousResearch/hermes-agent
+20. trimstray/the-book-of-secret-knowledge — 265757 stars
+https://github.com/trimstray/the-book-of-secret-knowledge
+21. torvalds/linux — 257853 stars
+https://github.com/torvalds/linux
+22. react/react — 252569 stars
+https://github.com/react/react
+23. multica-ai/andrej-karpathy-skills — 240935 stars
+https://github.com/multica-ai/andrej-karpathy-skills
+24. anomalyco/opencode — 232840 stars
+https://github.com/anomalyco/opencode
+25. TheAlgorithms/Python — 226797 stars
+https://github.com/TheAlgorithms/Python
+26. firecrawl/firecrawl — 220044 stars
+https://github.com/firecrawl/firecrawl
+27. yt-dlp/yt-dlp — 215244 stars
+https://github.com/yt-dlp/yt-dlp
+28. n8n-io/n8n — 214049 stars
+https://github.com/n8n-io/n8n
+29. ossu/computer-science — 213263 stars
+https://github.com/ossu/computer-science
+30. vuejs/vue — 211884 stars
+https://github.com/vuejs/vue
+31. DietrichGebert/ponytail — 211822 stars
+https://github.com/DietrichGebert/ponytail
+32. DigitalPlatDev/FreeDomain — 211074 stars
+https://github.com/DigitalPlatDev/FreeDomain
+33. anthropics/skills — 207730 stars
+https://github.com/anthropics/skills
+34. massgravel/Microsoft-Activation-Scripts — 203129 stars
+https://github.com/massgravel/Microsoft-Activation-Scripts
+35. microsoft/markitdown — 201502 stars
+https://github.com/microsoft/markitdown
+36. tensorflow/tensorflow — 201315 stars
+https://github.com/tensorflow/tensorflow
+37. avelino/awesome-go — 199409 stars
+https://github.com/avelino/awesome-go
+38. trekhleb/javascript-algorithms — 196762 stars
+https://github.com/trekhleb/javascript-algorithms
+39. microsoft/vscode — 195566 stars
+https://github.com/microsoft/vscode
+40. 521xueweihan/HelloGitHub — 194942 stars
+https://github.com/521xueweihan/HelloGitHub
+41. ultraworkers/claw-code — 194540 stars
+https://github.com/ultraworkers/claw-code
+42. ohmyzsh/ohmyzsh — 191172 stars
+https://github.com/ohmyzsh/ohmyzsh
+43. ollama/ollama — 190109 stars
+https://github.com/ollama/ollama
+44. Significant-Gravitas/AutoGPT — 188497 stars
+https://github.com/Significant-Gravitas/AutoGPT
+45. jackfrued/Python-100-Days — 188208 stars
+https://github.com/jackfrued/Python-100-Days
+46. CyC2018/CS-Notes — 186692 stars
+https://github.com/CyC2018/CS-Notes
+47. getify/You-Dont-Know-JS — 184842 stars
+https://github.com/getify/You-Dont-Know-JS
+48. flutter/flutter — 181606 stars
+https://github.com/flutter/flutter
+49. f/prompts.chat — 179967 stars
+https://github.com/f/prompts.chat
+50. stablyai/orca — 179504 stars
+https://github.com/stablyai/orca
+51. github/gitignore — 176520 stars
+https://github.com/github/gitignore
+52. twbs/bootstrap — 175189 stars
+https://github.com/twbs/bootstrap
+53. msitarzewski/agency-agents — 175026 stars
+https://github.com/msitarzewski/agency-agents
+54. huggingface/transformers — 169791 stars
+https://github.com/huggingface/transformers
+55. AUTOMATIC1111/stable-diffusion-webui — 165438 stars
+https://github.com/AUTOMATIC1111/stable-diffusion-webui
+56. clash-verge-rev/clash-verge-rev — 164193 stars
+https://github.com/clash-verge-rev/clash-verge-rev
+57. nextlevelbuilder/ui-ux-pro-max-skill — 163312 stars
+https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+58. langgenius/dify — 162989 stars
+https://github.com/langgenius/dify
+59. jlevy/the-art-of-command-line — 162958 stars
+https://github.com/jlevy/the-art-of-command-line
+60. open-webui/open-webui — 160979 stars
+https://github.com/open-webui/open-webui
+61. farion1231/cc-switch — 160932 stars
+https://github.com/farion1231/cc-switch
+62. Graphify-Labs/graphify — 160577 stars
+https://github.com/Graphify-Labs/graphify
+63. Snailclimb/JavaGuide — 159873 stars
+https://github.com/Snailclimb/JavaGuide
+64. anthropics/claude-code — 159170 stars
+https://github.com/anthropics/claude-code
+65. Genymobile/scrcpy — 157358 stars
+https://github.com/Genymobile/scrcpy
+66. langflow-ai/langflow — 157250 stars
+https://github.com/langflow-ai/langflow
+67. github/spec-kit — 155426 stars
+https://github.com/github/spec-kit
+68. Comfy-Org/ComfyUI — 151184 stars
+https://github.com/Comfy-Org/ComfyUI
+69. langchain-ai/langchain — 150747 stars
+https://github.com/langchain-ai/langchain
+70. harry0703/MoneyPrinterTurbo — 149047 stars
+https://github.com/harry0703/MoneyPrinterTurbo
+71. airbnb/javascript — 148011 stars
+https://github.com/airbnb/javascript
+72. Shubhamsaboo/awesome-llm-apps — 147985 stars
+https://github.com/Shubhamsaboo/awesome-llm-apps
+73. iptv-org/iptv — 146686 stars
+https://github.com/iptv-org/iptv
+74. ripienaar/free-for-dev — 145478 stars
+https://github.com/ripienaar/free-for-dev
+75. x1xhlol/system-prompts-and-models-of-ai-tools — 145151 stars
+https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
+76. vercel/next.js — 144014 stars
+https://github.com/vercel/next.js
+77. yangshun/tech-interview-handbook — 143954 stars
+https://github.com/yangshun/tech-interview-handbook
+78. garrytan/gstack — 143881 stars
+https://github.com/garrytan/gstack
+79. microsoft/PowerToys — 142198 stars
+https://github.com/microsoft/PowerToys
+80. ytdl-org/youtube-dl — 141759 stars
+https://github.com/ytdl-org/youtube-dl
+81. VoltAgent/awesome-design-md — 140102 stars
+https://github.com/VoltAgent/awesome-design-md
+82. golang/go — 139463 stars
+https://github.com/golang/go
+83. ggml-org/llama.cpp — 139133 stars
+https://github.com/ggml-org/llama.cpp
+84. openai/codex — 138261 stars
+https://github.com/openai/codex
+85. excalidraw/excalidraw — 137365 stars
+https://github.com/excalidraw/excalidraw
+86. labuladong/fucking-algorithm — 136148 stars
+https://github.com/labuladong/fucking-algorithm
+87. rustdesk/rustdesk — 135142 stars
+https://github.com/rustdesk/rustdesk
+88. krahets/hello-algo — 133252 stars
+https://github.com/krahets/hello-algo
+89. shadcn-ui/ui — 130538 stars
+https://github.com/shadcn-ui/ui
+90. Chalarangelo/30-seconds-of-code — 129731 stars
+https://github.com/Chalarangelo/30-seconds-of-code
+91. Leonxlnx/taste-skill — 128952 stars
+https://github.com/Leonxlnx/taste-skill
+92. kubernetes/kubernetes — 128896 stars
+https://github.com/kubernetes/kubernetes
+93. Hack-with-Github/Awesome-Hacking — 128086 stars
+https://github.com/Hack-with-Github/Awesome-Hacking
+94. react/react-native — 127111 stars
+https://github.com/react/react-native
+95. earendil-works/pi — 126992 stars
+https://github.com/earendil-works/pi
+96. debpalash/VoiceStudio — 126924 stars
+https://github.com/debpalash/VoiceStudio
+97. JuliusBrussee/caveman — 126563 stars
+https://github.com/JuliusBrussee/caveman
+98. TauricResearch/TradingAgents — 126258 stars
+https://github.com/TauricResearch/TradingAgents
+99. pbakaus/impeccable — 126113 stars
+https://github.com/pbakaus/impeccable
+100. microsoft/generative-ai-for-beginners — 125344 stars
+https://github.com/microsoft/generative-ai-for-beginners
+101. addyosmani/agent-skills — 124563 stars
+https://github.com/addyosmani/agent-skills
+102. electron/electron — 124338 stars
+https://github.com/electron/electron
+103. nodejs/node — 123666 stars
+https://github.com/nodejs/node
+104. browser-use/browser-use — 123384 stars
+https://github.com/browser-use/browser-use
+105. thedotmack/claude-mem — 122805 stars
+https://github.com/thedotmack/claude-mem
+106. sherlock-project/sherlock — 122755 stars
+https://github.com/sherlock-project/sherlock
+107. 2dust/v2rayN — 122730 stars
+https://github.com/2dust/v2rayN
+108. rust-lang/rust — 122624 stars
+https://github.com/rust-lang/rust
+109. godotengine/godot — 122071 stars
+https://github.com/godotengine/godot
+110. paperclipai/paperclip — 121564 stars
+https://github.com/paperclipai/paperclip
+111. immich-app/immich — 121362 stars
+https://github.com/immich-app/immich
+112. mrdoob/three.js — 121070 stars
+https://github.com/mrdoob/three.js
+113. jaywcjlove/awesome-mac — 120900 stars
+https://github.com/jaywcjlove/awesome-mac
+114. Panniantong/Agent-Reach — 120060 stars
+https://github.com/Panniantong/Agent-Reach
+115. justjavac/free-programming-books-zh_CN — 119821 stars
+https://github.com/justjavac/free-programming-books-zh_CN
+116. supabase/supabase — 115936 stars
+https://github.com/supabase/supabase
+117. openai/whisper — 114659 stars
+https://github.com/openai/whisper
+118. d3/d3 — 114132 stars
+https://github.com/d3/d3
+119. tauri-apps/tauri — 113590 stars
+https://github.com/tauri-apps/tauri
+120. papers-we-love/papers-we-love — 112356 stars
+https://github.com/papers-we-love/papers-we-love
+121. nexu-io/open-design — 112143 stars
+https://github.com/nexu-io/open-design
+122. microsoft/TypeScript — 112044 stars
+https://github.com/microsoft/TypeScript
+123. fatedier/frp — 111206 stars
+https://github.com/fatedier/frp
+124. google-gemini/gemini-cli — 109945 stars
+https://github.com/google-gemini/gemini-cli
+125. ruanyf/weekly — 109936 stars
+https://github.com/ruanyf/weekly
+126. rasbt/LLMs-from-scratch — 109932 stars
+https://github.com/rasbt/LLMs-from-scratch
+127. tt-a1i/archify — 109596 stars
+https://github.com/tt-a1i/archify
+128. axios/axios — 109388 stars
+https://github.com/axios/axios
+129. D4Vinci/Scrapling — 109303 stars
+https://github.com/D4Vinci/Scrapling
+130. denoland/deno — 109124 stars
+https://github.com/denoland/deno
+131. ruvnet/RuView — 107291 stars
+https://github.com/ruvnet/RuView
+132. pytorch/pytorch — 105969 stars
+https://github.com/pytorch/pytorch
+133. goldbergyoni/nodebestpractices — 105811 stars
+https://github.com/goldbergyoni/nodebestpractices
+134. microsoft/terminal — 105649 stars
+https://github.com/microsoft/terminal
+135. fastapi/fastapi — 105368 stars
+https://github.com/fastapi/fastapi
+136. deepseek-ai/DeepSeek-V3 — 105026 stars
+https://github.com/deepseek-ai/DeepSeek-V3
+137. Anduin2017/HowToCook — 104760 stars
+https://github.com/Anduin2017/HowToCook
+138. neovim/neovim — 104342 stars
+https://github.com/neovim/neovim
+139. localsend/localsend — 103719 stars
+https://github.com/localsend/localsend
+140. react/create-react-app — 103191 stars
+https://github.com/react/create-react-app
+141. NationalSecurityAgency/ghidra — 102970 stars
+https://github.com/NationalSecurityAgency/ghidra
+142. microsoft/playwright — 102444 stars
+https://github.com/microsoft/playwright
+143. karpathy/autoresearch — 102181 stars
+https://github.com/karpathy/autoresearch
+144. heygen-com/hyperframes — 101929 stars
+https://github.com/heygen-com/hyperframes
+145. angular/angular — 101554 stars
+https://github.com/angular/angular
+146. mtdvio/every-programmer-should-know — 100703 stars
+https://github.com/mtdvio/every-programmer-should-know
+147. ant-design/ant-design — 100573 stars
+https://github.com/ant-design/ant-design
+148. OpenCut-app/OpenCut — 100399 stars
+https://github.com/OpenCut-app/OpenCut
+149. hacksider/Deep-Live-Cam — 99510 stars
+https://github.com/hacksider/Deep-Live-Cam
+150. mui/material-ui — 99482 stars
+https://github.com/mui/material-ui
+151. pingdotgg/t3code — 99202 stars
+https://github.com/pingdotgg/t3code
+152. tailwindlabs/tailwindcss — 99155 stars
+https://github.com/tailwindlabs/tailwindcss
+153. punkpeye/awesome-mcp-servers — 99145 stars
+https://github.com/punkpeye/awesome-mcp-servers
+154. florinpop17/app-ideas — 98912 stars
+https://github.com/florinpop17/app-ideas
+155. vllm-project/vllm — 98807 stars
+https://github.com/vllm-project/vllm
+156. Stirling-Tools/Stirling-PDF — 98767 stars
+https://github.com/Stirling-Tools/Stirling-PDF
+157. nvbn/thefuck — 98232 stars
+https://github.com/nvbn/thefuck
+158. Ebony-Vinyl/dsh-our-free-model — 97967 stars
+https://github.com/Ebony-Vinyl/dsh-our-free-model
+159. 3b1b/manim — 97698 stars
+https://github.com/3b1b/manim
+160. oven-sh/bun — 97351 stars
+https://github.com/oven-sh/bun
+161. microsoft/Web-Dev-For-Beginners — 97322 stars
+https://github.com/microsoft/Web-Dev-For-Beginners
+162. zed-industries/zed — 96752 stars
+https://github.com/zed-industries/zed
+163. odysseus-dev/odysseus — 96413 stars
+https://github.com/odysseus-dev/odysseus
+164. Egonex-AI/Understand-Anything — 96333 stars
+https://github.com/Egonex-AI/Understand-Anything
+165. nvm-sh/nvm — 96324 stars
+https://github.com/nvm-sh/nvm
+166. puppeteer/puppeteer — 95961 stars
+https://github.com/puppeteer/puppeteer
+167. louislam/uptime-kuma — 95513 stars
+https://github.com/louislam/uptime-kuma
+168. infiniflow/ragflow — 95499 stars
+https://github.com/infiniflow/ragflow
+169. OpenHands/OpenHands — 95489 stars
+https://github.com/OpenHands/OpenHands
+170. iluwatar/java-design-patterns — 94911 stars
+https://github.com/iluwatar/java-design-patterns
+171. ryanmcdermott/clean-code-javascript — 94669 stars
+https://github.com/ryanmcdermott/clean-code-javascript
+172. PaddlePaddle/PaddleOCR — 94361 stars
+https://github.com/PaddlePaddle/PaddleOCR
+173. koala73/worldmonitor — 94095 stars
+https://github.com/koala73/worldmonitor
+174. cheaper-inference/OmniRoute — 93908 stars
+https://github.com/cheaper-inference/OmniRoute
+175. astral-sh/uv — 93271 stars
+https://github.com/astral-sh/uv
+176. home-assistant/core — 92845 stars
+https://github.com/home-assistant/core
+177. modelcontextprotocol/servers — 92838 stars
+https://github.com/modelcontextprotocol/servers
+178. microsoft/ML-For-Beginners — 92791 stars
+https://github.com/microsoft/ML-For-Beginners
+179. bitcoin/bitcoin — 92414 stars
+https://github.com/bitcoin/bitcoin
+180. MunGell/awesome-for-beginners — 92401 stars
+https://github.com/MunGell/awesome-for-beginners
+181. deepseek-ai/DeepSeek-R1 — 92087 stars
+https://github.com/deepseek-ai/DeepSeek-R1
+182. opencv/opencv — 92026 stars
+https://github.com/opencv/opencv
+183. storybookjs/storybook — 91939 stars
+https://github.com/storybookjs/storybook
+184. ByteByteGoHq/system-design-101 — 91702 stars
+https://github.com/ByteByteGoHq/system-design-101
+185. syncthing/syncthing — 91673 stars
+https://github.com/syncthing/syncthing
+186. mermaid-js/mermaid — 91440 stars
+https://github.com/mermaid-js/mermaid
+187. django/django — 91315 stars
+https://github.com/django/django
+188. gohugoio/hugo — 90713 stars
+https://github.com/gohugoio/hugo
+189. sveltejs/svelte — 90225 stars
+https://github.com/sveltejs/svelte
+190. PanJiaChen/vue-element-admin — 90058 stars
+https://github.com/PanJiaChen/vue-element-admin
+191. datawhalechina/hello-agents — 89858 stars
+https://github.com/datawhalechina/hello-agents
+192. rtk-ai/rtk — 89780 stars
+https://github.com/rtk-ai/rtk
+193. gin-gonic/gin — 89773 stars
+https://github.com/gin-gonic/gin
+194. ChatGPTNextWeb/NextChat — 88975 stars
+https://github.com/ChatGPTNextWeb/NextChat
+195. unclecode/crawl4ai — 88945 stars
+https://github.com/unclecode/crawl4ai
+196. career-ops-hq/career-ops — 88275 stars
+https://github.com/career-ops-hq/career-ops
+197. 666ghj/MiroFish — 88175 stars
+https://github.com/666ghj/MiroFish
+198. OpenMontageInc/OpenMontage — 87400 stars
+https://github.com/OpenMontageInc/OpenMontage
+199. bregman-arie/devops-exercises — 87157 stars
+https://github.com/bregman-arie/devops-exercises
+200. cloudflare/security-audit-skill — 86960 stars
+https://github.com/cloudflare/security-audit-skill
